@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Modern Gaming Palette (Vibrant & Dark) -->
+    <color name="primary">#7C4DFF</color>
+    <color name="primary_variant">#3F1D9B</color>
+    <color name="primary_light">#B47CFF</color>
+    <color name="primary_dark">#3F1D9B</color>
+
+    <color name="secondary">#FF4081</color>
+    <color name="accent">#00E5FF</color>
+
+    <color name="background_start">#1A0B2E</color>
+    <color name="background_end">#090412</color>
+
+    <color name="surface_glass">#33FFFFFF</color>
+    <color name="surface_card">#1F1138</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="white_60">#99FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray">#808080</color>
+
+    <color name="gold">#FFD700</color>
+    <color name="gold_glow">#40FFD700</color>
+
+    <color name="correct_green">#00E676</color>
+    <color name="wrong_red">#FF5252</color>
+
+    <color name="level_easy">#4CAF50</color>
+    <color name="level_medium">#FF9800</color>
+    <color name="level_hard">#F44336</color>
+
+    <color name="level_locked_bg">#2A1D42</color>
+    <color name="level_unlocked_bg">#FFFFFF</color>
+    <color name="level_text_purple">#5E35B1</color>
+
+    <color name="banner_purple">#4A148C</color>
+</resources>
